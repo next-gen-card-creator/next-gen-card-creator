@@ -1,0 +1,120 @@
+<!--
+  Text for the add-on's AnkiWeb page (https://ankiweb.net/shared/addons → upload).
+  Title: Next-gen Card Creator: lecture slides to cloze cards
+  Supported Anki versions: 26.9 and newer (the only ones tested).
+  Support page: https://github.com/next-gen-card-creator/next-gen-card-creator/issues
+  Paste everything below this comment into the description box; AnkiWeb takes basic HTML.
+  The pictures are docs/listing/*.webp, served from the public GitHub repo, so mirror the repo
+  before saving. Check the preview before saving.
+  The screenshots show a CC BY-SA lecture from Open.Michigan, never the author's own course
+  slides; keep the credit at the end while they do. The key ending in them is a placeholder.
+  hero, choose-ai, add and how-it-works were re-shot 2026-12-13 for the AI choice, from
+  screenshots of the add-on in a stand-in for Anki.
+-->
+<img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/hero.webp" alt="Next-gen Card Creator: lecture slides in, reviewed cloze cards out. Cards from lectures and question sets, you check and edit every card, free with Gemini or your Claude plan">
+
+<b>Turn lecture slides into reviewed, high-yield cloze cards, without leaving Anki.</b>
+
+Hi! I'm a medical student with a 600+ day Anki streak, and I made this to save time creating Anki flashcards. I tried Anki-MCP, but I thought the process could be simpler and more streamlined, and that you should be able to edit the cards the AI writes before they go into your decks (because we all know AI isn't perfect).
+
+The add-on is free, and so is the AI if you want it to be. Before every lecture you choose which AI writes the cards: <b>Gemini</b>, with your own free key from Google AI Studio, or <b>Claude</b>, with your own Claude plan in the Claude Desktop app. The window walks you through setting up either one, step by step. See <b>Choosing the AI</b> below.
+
+<b>How it works</b>
+<img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/how-it-works.webp" alt="Open Card Creator and choose a lecture PDF; pick the deck and the AI and press Make cards; the AI reads the slides and writes the cards (with Claude, press Enter in Claude Desktop); check and edit each card next to its slide; Add to Anki; study them">
+
+<b>Getting started</b>
+<ol>
+<li><b>Install it:</b> in Anki, go to <b>Tools → Add-ons → Get Add-ons…</b>, paste the code at the top of this page, and restart Anki.</li>
+<li><b>Open it:</b> press <b>Card Creator</b> in Anki's top bar (or <b>Tools → Next-gen Card Creator</b>).</li>
+<li><b>Choose your lecture:</b> press <i>Choose a lecture PDF</i>, or drop the PDF on the window. For a question set (a case, tutorial or list of questions), choose the questions together with any reading material, and check the add-on says they are questions to answer.</li>
+<li><b>Pick the deck and tags:</b> type a new deck name or pick one you already have. The lecture's name is suggested as a tag.</li>
+<li><b>Choose the AI</b> under <i>Which AI writes the cards?</i> The first time, set it up (once):
+<ul>
+<li><b>Google AI Studio (Gemini):</b> open <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a>, sign in with a Google account, press <i>Create API key</i>, copy the key and paste it into the add-on. The add-on shows each step with pictures; it takes about two minutes.</li>
+<li><b>Claude Desktop (Claude):</b> 1) install <a href="https://claude.ai/download">Claude Desktop</a> and sign in; 2) press <i>Add to Claude</i> in the add-on, then <i>Install</i> in the box Claude shows. Each step ticks itself off when it's done.</li>
+</ul></li>
+<li><b>Make the cards:</b> press <i>Make cards with Gemini</i> (or <i>with Claude</i>).
+<ul>
+<li>With Gemini, the cards are written right there, usually in about a minute. You can minimise the window and keep using Anki.</li>
+<li>With Claude, Claude Desktop opens with the message already typed: press <b>Enter</b>. The first time, Claude asks to use Next-gen Card Creator: choose <b>Always allow</b>. When Claude says it's finished, go back to Card Creator in Anki: the cards are waiting there.</li>
+</ul></li>
+<li><b>Check the cards:</b> each card sits next to its slide. Untick any you don't want, highlight words to make a blank, press <i>Define</i> to explain a term, <i>Combine…</i> to merge two cards, or <i>Crop slide</i> to keep only part of the slide.</li>
+<li><b>Add to Anki:</b> the ticked cards go into your deck, slide on the back. Changed your mind? <i>Undo add to Anki</i> takes the whole batch back out.</li>
+</ol>
+<img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/choose-ai.webp" alt="Which AI writes the cards? Google AI Studio (Gemini) or Claude Desktop, with Claude Desktop's two setup steps ticked off">
+
+Card Creator is in its first version, but here are its best features:
+
+<b>1. High-yield cards from your lecture slides</b>
+<ul>
+<li><b>Content filtering:</b> the AI reads every slide and keeps what the lecture stresses, so you get high-yield cards, not one card per bullet point.</li>
+<li><b>Slides on the back:</b> each cloze card has its lecture slide on the back automatically. Crop just the part you want, or paste your own picture.</li>
+<li><b>Live progress:</b> while the cards are written you can see what the AI is doing. Minimise the window and keep using Anki in the meantime.</li>
+</ul>
+<img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/high-yield.webp" alt="The progress panel while the AI writes, and a troponin card with its slide on the back">
+
+<b>2. Edit and preview every card</b>
+<ul>
+<li><b>See it as Anki will:</b> each card's front is shown exactly as it will look in your reviews.</li>
+<li><b>Add and remove cloze:</b> highlight words and choose <i>Blank</i> or <i>Same number</i>. Click a blank to change its number or remove it. Anki's own shortcuts work too.</li>
+<li><b>Untick</b> any card you don't want; nothing is added until you say so.</li>
+</ul>
+<img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/edit.webp" alt="Highlighting words on a card front, with the Blank, Same number and Define toolbar">
+
+<b>3. Straight into new or existing decks</b>
+No more uploading your slides to an AI chat and then copying and pasting each card into Anki one by one (that is what I used to do). The cards the add-on writes go straight into your deck:
+<ul>
+<li>Cards go directly into the deck you pick, new or existing, with their tags and slides, so there's no importing or moving cards afterwards.</li>
+<li>Adding the same lecture again updates its cards instead of making copies, and one <i>Undo</i> takes a whole batch back.</li>
+<li>Open it from <b>Card Creator</b> in Anki's top bar, or <b>Tools → Next-gen Card Creator</b>.</li>
+</ul>
+<img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/add.webp" alt="Added 18 cards to Medicine::Cardiology, and a troponin card in Anki's reviewer with its slide on the back">
+
+<b>4. Define terms with AI</b>
+One of the worst feelings is looking at an Anki card, finding a term you have no recollection of, and then having to search for it on Google and add it to the card yourself. Not anymore:
+<ul>
+<li>Highlight a term and press <i>Define</i>. The AI writes a short definition for the way your slide uses it, and it appears on the back of the card as a card extra.</li>
+<li>Edit or remove a definition with one click.</li>
+</ul>
+<img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/define.webp" alt="A definition of pleuritic chest pain on the back of a pericarditis card">
+
+<b>5. Combine related cards</b>
+<ul>
+<li>Mark related cards with <i>Combine…</i> and merge them into a single card, reducing your total number of cards.</li>
+</ul>
+<img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/combine.webp" alt="A troponin card and a creatine kinase card combined into one card with both slides on the back">
+
+<b>Choosing the AI</b>
+<ul>
+<li><b>Google AI Studio (Gemini):</b> make a free key at <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a> in about two minutes and paste it in once; the add-on shows each step with pictures. A free key has a daily limit (a lecture uses one to three of its requests); turning on billing for the key removes it.</li>
+<li><b>Claude Desktop (Claude):</b> install the free <a href="https://claude.ai/download">Claude Desktop</a> app, sign in, and press <i>Add to Claude</i> in the add-on, then <i>Install</i> in Claude; a few minutes, once. Then <i>Make cards with Claude</i> opens Claude with the message ready, and you press Enter. It uses your Claude plan (Free, Pro or Max), so there is no key and nothing extra to pay.</li>
+<li>You pick again for every lecture, so you can switch when one runs out for the day.</li>
+</ul>
+
+<b>Also</b>
+<ul>
+<li><b>Question sets:</b> studying from a case, tutorial or list of questions? Choose the questions together with any reading material, and the cards answer the questions from those readings. Works with Gemini and Claude.</li>
+<li><b>Fewer duplicates:</b> cards that closely match ones already in your collection are flagged.</li>
+<li><b>Your style:</b> cards are written in the style of your existing cards on the same note type.</li>
+</ul>
+
+<b>Key caveats</b>
+<ul>
+<li>Next-gen Card Creator only makes <b>cloze</b> cards (note type <i>Next-gen Cloze</i>, created the first time). Image occlusion is not supported.</li>
+<li>Cards are written by AI and can be wrong, so check them; that's what the review screen is for. They are not medical advice.</li>
+<li>Needs Anki 26.9 or newer and an internet connection; Claude Desktop runs on Windows and Mac.</li>
+<li>You must be 18 or older. With Gemini you agree to <a href="https://ai.google.dev/gemini-api/terms">Google's Gemini API terms</a> when you save your key; with Claude, your Claude account's terms apply.</li>
+</ul>
+
+<b>Privacy</b>
+The slide text and pictures, and up to 25 of your existing cards on this note type (as style examples), are sent to the AI you choose: to Google with <i>your</i> key, under <a href="https://ai.google.dev/gemini-api/terms">Google's Gemini API terms</a> (on a free key Google may use them to improve its products), or to Anthropic through <i>your</i> Claude Desktop, under your Claude account's terms. Only upload material you're allowed to share: nothing personal or confidential, and no slides your university says not to share. Nothing is sent to me. Your key and your lectures stay on your computer.
+
+<b>Problems and ideas</b>
+Found a bug or have an idea? Report it on <a href="https://github.com/next-gen-card-creator/next-gen-card-creator/issues">GitHub</a>.
+
+<a href="https://github.com/next-gen-card-creator/next-gen-card-creator/issues"><img src="https://raw.githubusercontent.com/next-gen-card-creator/next-gen-card-creator/main/docs/listing/github.webp" alt="Problems or ideas? Tell me on GitHub" width="461"></a>
+
+<b>Licence</b>
+Next-gen Card Creator, © 2026 its developers. Not made or endorsed by Anthropic or Google. Free and open source under the <a href="https://github.com/next-gen-card-creator/next-gen-card-creator/blob/main/LICENSE">AGPL-3.0</a>, with the additional terms in its <a href="https://github.com/next-gen-card-creator/next-gen-card-creator/blob/main/NOTICE">NOTICE</a>: copies keep this credit, and modified versions need their own name.
+
+<i>The screenshots show slides from "Acute Coronary Syndromes" by Kim A. Eagle, M.D., University of Michigan (<a href="https://open.umich.edu/find/open-educational-resources/medical/cardiovascular-m2">Open.Michigan</a>, 2012), licensed <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Only the first 34 slides were used, and they appear here as screenshots of the add-on. The screenshots that show these slides are shared under the same licence.</i>

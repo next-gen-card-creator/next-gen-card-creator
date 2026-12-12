@@ -1,0 +1,30 @@
+{
+  "about": "Rules written in both Python (the add-on) and TypeScript (the page, the website, the Claude Desktop extension). addon/tests/test_shared_rules.py and lib/shared-rules.test.ts both check every case here.",
+  "mediaName": [
+    { "bytesHex": "89504e470d0a1a0a", "ext": "png", "name": "cardmaker-4caece539b039b16e162.png" },
+    { "bytesHex": "ffd8ffe000104a464946", "ext": "jpg", "name": "cardmaker-4788425782b823941975.jpg" }
+  ],
+  "ankiTag": [
+    ["Acute coronary syndromes", "Acute_coronary_syndromes"],
+    ["Week 3\tCardiology", "Week_3_Cardiology"],
+    ["line\nbreak", "line_break"],
+    ["  spaced  out ", "_spaced_out_"],
+    ["no\u00a0break", "no_break"],
+    ["already_one", "already_one"]
+  ],
+  "isCloze": [
+    ["{{c1::Troponin}} rises within hours", true],
+    ["<b>STEMI</b> {{c12::ST elevation}}", true],
+    ["Plain front of a basic card", false],
+    ["{{C1::capital C}}", false],
+    ["", false]
+  ],
+  "pointerFolder": [
+    { "platform": "win32", "env": { "APPDATA": "C:\\Users\\Sam\\AppData\\Roaming" }, "home": "C:\\Users\\Sam", "folder": "C:\\Users\\Sam\\AppData\\Roaming\\next-gen-card-creator" },
+    { "platform": "win32", "env": {}, "home": "C:\\Users\\Sam", "folder": "C:\\Users\\Sam\\AppData\\Roaming\\next-gen-card-creator" },
+    { "platform": "win32", "env": { "APPDATA": "" }, "home": "C:\\Users\\Sam", "folder": "C:\\Users\\Sam\\AppData\\Roaming\\next-gen-card-creator" },
+    { "platform": "darwin", "env": { "XDG_CONFIG_HOME": "/ignored" }, "home": "/Users/sam", "folder": "/Users/sam/Library/Application Support/next-gen-card-creator" },
+    { "platform": "linux", "env": { "XDG_CONFIG_HOME": "/home/sam/.cfg" }, "home": "/home/sam", "folder": "/home/sam/.cfg/next-gen-card-creator" },
+    { "platform": "linux", "env": {}, "home": "/home/sam", "folder": "/home/sam/.config/next-gen-card-creator" }
+  ]
+}

@@ -1,0 +1,24 @@
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTs from "eslint-config-next/typescript";
+
+const eslintConfig = defineConfig([
+  ...nextVitals,
+  ...nextTs,
+  // Override default ignores of eslint-config-next.
+  globalIgnores([
+    // Default ignores of eslint-config-next:
+    ".next/**",
+    "out/**",
+    "build/**",
+    "next-env.d.ts",
+    // Built output: the add-on page (scripts/build-addon.mjs) and the desktop app.
+    "addon/web/**",
+    "addon/claude/**",
+    ".build-mcpb/**",
+    "dist-addon/**",
+    "dist-desktop/**",
+  ]),
+]);
+
+export default eslintConfig;
