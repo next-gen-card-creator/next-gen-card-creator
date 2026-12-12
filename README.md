@@ -5,6 +5,11 @@ to the card rulebook in [lib/rules.ts](lib/rules.ts). Before every lecture you c
 **Claude**, with your own Claude plan in the Claude Desktop app (Anki add-on only). Runs inside Anki as an add-on, on your own
 computer, or online on Vercel where each visitor uses their own Gemini key (see "Putting it online").
 
+## Install the Anki add-on
+
+In Anki, go to **Tools → Add-ons → Get Add-ons…**, paste the code **1122817083** and restart Anki. Its AnkiWeb page,
+with a step-by-step guide: https://ankiweb.net/shared/info/1122817083
+
 ## First-time setup
 
 1. Make a Google AI Studio key at https://aistudio.google.com/apikey (the app's key box shows each step with
@@ -118,8 +123,9 @@ whole batch back. Cards use the "Next-gen Cloze" note type, which is created the
   also links `addon/` into Anki's add-ons folder, so restarting Anki picks up each build.
 - **Checking it by script:** start Anki with `QTWEBENGINE_REMOTE_DEBUGGING=9337` (the window can then be driven
   through the Chrome DevTools Protocol) and `NGCC_OPEN_ON_START=1` (opens the window once the profile loads).
-- **Publishing:** upload the .ankiaddon at https://ankiweb.net/shared/addons (needs an AnkiWeb account). The
-  listing text is in [docs/ankiweb-listing.html](docs/ankiweb-listing.html).
+- **Publishing:** the add-on is live at https://ankiweb.net/shared/info/1122817083 (code 1122817083); upload a new
+  .ankiaddon at https://ankiweb.net/shared/addons (needs an AnkiWeb account). The listing text is in
+  [docs/ankiweb-listing.html](docs/ankiweb-listing.html).
 
 ## Licence
 
